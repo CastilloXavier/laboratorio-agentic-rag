@@ -1,0 +1,878 @@
+[
+  {
+    "id_pregunta": "P1",
+    "ejecucion": 1,
+    "pregunta": "¿Cuál es el importe mínimo para retirar dinero?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuál es el importe mínimo para retirar dinero?",
+        "ids": [
+          "doc-07",
+          "doc-11",
+          "doc-09"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 661,
+    "tokens_salida": 62,
+    "latencia_ms": 1029,
+    "respuesta": "El importe mínimo de retirada es de **20 €** [doc-07].\n\nTen en cuenta que para retirar dinero necesitas tener tu cuenta verificada, y el dinero se enviará al mismo método que usaste para depositar.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P1",
+    "ejecucion": 2,
+    "pregunta": "¿Cuál es el importe mínimo para retirar dinero?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuál es el importe mínimo para retirar dinero?",
+        "ids": [
+          "doc-07",
+          "doc-11",
+          "doc-09"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 661,
+    "tokens_salida": 51,
+    "latencia_ms": 1456,
+    "respuesta": "El importe mínimo de retirada es de **20 €** [doc-07].\n\nAdemás, ten en cuenta que tu cuenta debe estar verificada para poder retirar dinero [doc-07].",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P1",
+    "ejecucion": 3,
+    "pregunta": "¿Cuál es el importe mínimo para retirar dinero?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuál es el importe mínimo para retirar dinero?",
+        "ids": [
+          "doc-07",
+          "doc-11",
+          "doc-09"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 661,
+    "tokens_salida": 47,
+    "latencia_ms": 1608,
+    "respuesta": "El importe mínimo de retirada es de **20 €** [doc-07].\n\nTen en cuenta que para retirar dinero tu cuenta debe estar verificada [doc-07].",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P1",
+    "ejecucion": 1,
+    "pregunta": "¿Cuál es el importe mínimo para retirar dinero?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "importe mínimo retirada dinero withdrawal",
+        "ids": [
+          "doc-07",
+          "doc-09"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 2597,
+    "tokens_salida": 129,
+    "latencia_ms": 2643,
+    "respuesta": "El importe mínimo para retirar dinero es **20 €** [doc-07]. \n\nTen en cuenta que tu cuenta debe estar verificada para poder hacer retiradas, y el dinero se enviará al mismo método que utilizaste para depositar.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P1",
+    "ejecucion": 2,
+    "pregunta": "¿Cuál es el importe mínimo para retirar dinero?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "importe mínimo retiro retirada dinero",
+        "ids": [
+          "doc-07",
+          "doc-11"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 2577,
+    "tokens_salida": 116,
+    "latencia_ms": 1629,
+    "respuesta": "El importe mínimo para retirar dinero es de **20 €** [doc-07]. \n\nTen en cuenta que para poder hacer una retirada, tu cuenta debe estar verificada.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P1",
+    "ejecucion": 3,
+    "pregunta": "¿Cuál es el importe mínimo para retirar dinero?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "importe mínimo retiro dinero retirada",
+        "ids": [
+          "doc-07",
+          "doc-11"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 2577,
+    "tokens_salida": 181,
+    "latencia_ms": 1856,
+    "respuesta": "El importe mínimo para retirar dinero es de **20 €** [doc-07].\n\nTen en cuenta que para poder retirar necesitas tener la cuenta verificada. Las retiradas se envían al mismo método que usaste para depositar, y el tiempo de procesamiento depende del método: menos de 24 horas para Bizum y PayPal, o entre 1 y 3 días hábiles para tarjeta y transferencia bancaria.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P2",
+    "ejecucion": 1,
+    "pregunta": "¿Hasta qué hora puedo hablar por el chat de atención al cliente?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Hasta qué hora puedo hablar por el chat de atención al cliente?",
+        "ids": [
+          "doc-12",
+          "doc-11",
+          "doc-06"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 599,
+    "tokens_salida": 92,
+    "latencia_ms": 1103,
+    "respuesta": "Según nuestro servicio de atención al cliente, el chat en directo funciona hasta las **01:00** (1:00 de la madrugada) todos los días [doc-12].\n\nSi necesitas ayuda fuera de ese horario, puedes escribir a soporte@bet4bet.example y recibirás respuesta en menos de 24 horas.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P2",
+    "ejecucion": 2,
+    "pregunta": "¿Hasta qué hora puedo hablar por el chat de atención al cliente?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Hasta qué hora puedo hablar por el chat de atención al cliente?",
+        "ids": [
+          "doc-12",
+          "doc-11",
+          "doc-06"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 599,
+    "tokens_salida": 88,
+    "latencia_ms": 1188,
+    "respuesta": "Según nuestra información, el chat en directo funciona hasta las **01:00** (1 de la madrugada) [doc-12]. \n\nEl tiempo medio de espera es inferior a 2 minutos. Fuera de ese horario puedes escribir a soporte@bet4bet.example, que responde en menos de 24 horas.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P2",
+    "ejecucion": 3,
+    "pregunta": "¿Hasta qué hora puedo hablar por el chat de atención al cliente?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Hasta qué hora puedo hablar por el chat de atención al cliente?",
+        "ids": [
+          "doc-12",
+          "doc-11",
+          "doc-06"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 599,
+    "tokens_salida": 26,
+    "latencia_ms": 896,
+    "respuesta": "El chat en directo está disponible hasta las **01:00** todos los días [doc-12].",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P2",
+    "ejecucion": 1,
+    "pregunta": "¿Hasta qué hora puedo hablar por el chat de atención al cliente?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "horarios atención al cliente chat soporte",
+        "ids": [
+          "doc-12",
+          "doc-06"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 2534,
+    "tokens_salida": 144,
+    "latencia_ms": 1665,
+    "respuesta": "El chat en directo funciona todos los días de **9:00 a 01:00** [doc-12]. El tiempo medio de espera es inferior a 2 minutos.\n\nFuera de ese horario puedes escribir a soporte@bet4bet.example, que responde en menos de 24 horas.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P2",
+    "ejecucion": 2,
+    "pregunta": "¿Hasta qué hora puedo hablar por el chat de atención al cliente?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "horario chat atención al cliente",
+        "ids": [
+          "doc-12",
+          "doc-11"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 2509,
+    "tokens_salida": 144,
+    "latencia_ms": 1661,
+    "respuesta": "El chat en directo está disponible todos los días de **9:00 a 01:00** [doc-12]. El tiempo medio de espera es inferior a 2 minutos.\n\nFuera de ese horario puedes escribir a **soporte@bet4bet.example**, que responde en menos de 24 horas.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P2",
+    "ejecucion": 3,
+    "pregunta": "¿Hasta qué hora puedo hablar por el chat de atención al cliente?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "horario chat atención al cliente",
+        "ids": [
+          "doc-12",
+          "doc-11"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 2533,
+    "tokens_salida": 173,
+    "latencia_ms": 1906,
+    "respuesta": "El chat en directo de atención al cliente funciona **todos los días de 9:00 a 01:00** [doc-12]. El tiempo medio de espera es inferior a 2 minutos.\n\nFuera de ese horario, puedes escribir a soporte@bet4bet.example, que responde en menos de 24 horas.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P3",
+    "ejecucion": 1,
+    "pregunta": "Si suspenden el partido al que he apostado, ¿me devolvéis la pasta?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "Si suspenden el partido al que he apostado, ¿me devolvéis la pasta?",
+        "ids": [
+          "doc-05",
+          "doc-11",
+          "doc-10"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 670,
+    "tokens_salida": 118,
+    "latencia_ms": 1373,
+    "respuesta": "Sí, te devolvemos el dinero. [doc-05]\n\nSi el evento se suspende, se aplaza más de 36 horas o se cancela, tu apuesta se declara nula y el importe se reintegra completamente a tu saldo en un plazo máximo de 48 horas.\n\nSi tu apuesta era combinada (múltiple), la selección anulada cuenta como cuota 1,00 y el resto de selecciones siguen vigentes.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P3",
+    "ejecucion": 2,
+    "pregunta": "Si suspenden el partido al que he apostado, ¿me devolvéis la pasta?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "Si suspenden el partido al que he apostado, ¿me devolvéis la pasta?",
+        "ids": [
+          "doc-05",
+          "doc-11",
+          "doc-10"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 670,
+    "tokens_salida": 113,
+    "latencia_ms": 1383,
+    "respuesta": "Sí, te devolvemos el dinero. [doc-05]\n\nSi el evento se suspende, se aplaza más de 36 horas o se cancela, tu apuesta se declara nula y te reintegramos el importe completo a tu saldo en un máximo de 48 horas.\n\nSi es una apuesta combinada, la selección anulada cuenta como cuota 1,00 y el resto de selecciones siguen vigentes.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P3",
+    "ejecucion": 3,
+    "pregunta": "Si suspenden el partido al que he apostado, ¿me devolvéis la pasta?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "Si suspenden el partido al que he apostado, ¿me devolvéis la pasta?",
+        "ids": [
+          "doc-05",
+          "doc-11",
+          "doc-10"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 670,
+    "tokens_salida": 111,
+    "latencia_ms": 1418,
+    "respuesta": "Sí, te la devolvemos [doc-05]. Si el evento se suspende, se aplaza más de 36 horas o se cancela, tu apuesta se declara nula y te reintegramos íntegramente el importe a tu saldo en un máximo de 48 horas.\n\nSi tu apuesta era combinada, la selección anulada cuenta como cuota 1,00 y el resto de selecciones siguen vigentes.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P3",
+    "ejecucion": 1,
+    "pregunta": "Si suspenden el partido al que he apostado, ¿me devolvéis la pasta?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "qué pasa si se suspende el partido apuesta reintegro devolución",
+        "ids": [
+          "doc-05",
+          "doc-11"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 2586,
+    "tokens_salida": 182,
+    "latencia_ms": 2358,
+    "respuesta": "Sí, te devolvemos la pasta. Si se suspende el partido, se anula la apuesta y recibirás el reintegro íntegro del importe a tu saldo en un plazo máximo de 48 horas [doc-05].\n\nSi tu apuesta es combinada (incluye varios partidos), solo se anula la selección del partido suspendido, y el resto de partidos de tu apuesta mantienen su vigencia.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P3",
+    "ejecucion": 2,
+    "pregunta": "Si suspenden el partido al que he apostado, ¿me devolvéis la pasta?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "qué pasa si se suspende un partido apuesta reembolso devolución",
+        "ids": [
+          "doc-05",
+          "doc-11"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 2587,
+    "tokens_salida": 201,
+    "latencia_ms": 2496,
+    "respuesta": "Sí, te devolvemos el dinero. Si un partido se suspende, se aplaza más de 36 horas o se cancela, tu apuesta se declara nula y te reintegramos el importe completo a tu saldo en un plazo máximo de 48 horas [doc-05].\n\nSi tu apuesta era combinada (varias selecciones), la selección del partido suspendido se computará como cuota 1,00 y el resto de tus selecciones seguirán activas.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P3",
+    "ejecucion": 3,
+    "pregunta": "Si suspenden el partido al que he apostado, ¿me devolvéis la pasta?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "qué pasa si se suspende un partido apuesta reembolso devolución",
+        "ids": [
+          "doc-05",
+          "doc-11"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 2587,
+    "tokens_salida": 232,
+    "latencia_ms": 2645,
+    "respuesta": "Sí, os devolvemos el dinero. Según nuestras condiciones [doc-05]:\n\n- Si el partido se **suspende, se aplaza más de 36 horas o se cancela**, la apuesta se declara nula.\n- **Os reintegraremos íntegramente el importe** a vuestro saldo disponible.\n- El plazo máximo es de **48 horas** desde que se resuelve la nulidad.\n\nSi es una apuesta combinada (con varios partidos), solo se anula esa selección (se cuenta como cuota 1,00) y el resto de selecciones siguen vigentes.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P4",
+    "ejecucion": 1,
+    "pregunta": "¿En qué ciudad están los servidores que calculan las cuotas del tenis en directo?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿En qué ciudad están los servidores que calculan las cuotas del tenis en directo?",
+        "ids": [
+          "doc-02",
+          "doc-03",
+          "doc-09"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 694,
+    "tokens_salida": 98,
+    "latencia_ms": 1158,
+    "respuesta": "Según la información disponible, las cuotas de tenis en directo las suministra OddsForge [doc-03], y los motores de cálculo de cuotas de OddsForge funcionan en el centro de datos Nodo Boreal [doc-03]. Sin embargo, el contexto no especifica en qué ciudad se encuentra ubicado el centro de datos Nodo Boreal.",
+    "correcta": false
+  },
+  {
+    "id_pregunta": "P4",
+    "ejecucion": 2,
+    "pregunta": "¿En qué ciudad están los servidores que calculan las cuotas del tenis en directo?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿En qué ciudad están los servidores que calculan las cuotas del tenis en directo?",
+        "ids": [
+          "doc-02",
+          "doc-03",
+          "doc-09"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 694,
+    "tokens_salida": 86,
+    "latencia_ms": 1074,
+    "respuesta": "Según la información disponible, las cuotas de tenis en directo las suministra OddsForge [doc-02], que aloja sus motores de cálculo de cuotas en el centro de datos Nodo Boreal [doc-03]. Sin embargo, el contexto no especifica en qué ciudad se encuentra ubicado este centro de datos.",
+    "correcta": false
+  },
+  {
+    "id_pregunta": "P4",
+    "ejecucion": 3,
+    "pregunta": "¿En qué ciudad están los servidores que calculan las cuotas del tenis en directo?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿En qué ciudad están los servidores que calculan las cuotas del tenis en directo?",
+        "ids": [
+          "doc-02",
+          "doc-03",
+          "doc-09"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 694,
+    "tokens_salida": 97,
+    "latencia_ms": 1257,
+    "respuesta": "Según el contexto, las cuotas de tenis en directo las suministra OddsForge [doc-02], y los motores de cálculo de cuotas de OddsForge funcionan en el centro de datos Nodo Boreal [doc-03]. Sin embargo, el contexto no especifica en qué ciudad se encuentra ubicado el centro de datos Nodo Boreal.",
+    "correcta": false
+  },
+  {
+    "id_pregunta": "P4",
+    "ejecucion": 1,
+    "pregunta": "¿En qué ciudad están los servidores que calculan las cuotas del tenis en directo?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "servidores cuotas tenis en directo ubicación ciudad",
+        "ids": [
+          "doc-02",
+          "doc-03"
+        ]
+      },
+      {
+        "consulta": "infraestructura servidores centro de datos localización",
+        "ids": [
+          "doc-04",
+          "doc-03"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 3110,
+    "tokens_salida": 197,
+    "latencia_ms": 2346,
+    "respuesta": "Las cuotas de tenis en directo las suministra el proveedor **OddsForge**, cuyos motores de cálculo funcionan en el centro de datos **Nodo Boreal**, ubicado en **Tartu, Estonia** [doc-02] [doc-03] [doc-04].",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P4",
+    "ejecucion": 2,
+    "pregunta": "¿En qué ciudad están los servidores que calculan las cuotas del tenis en directo?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "servidores cuotas tenis directo ubicación ciudad",
+        "ids": [
+          "doc-02",
+          "doc-03"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 2617,
+    "tokens_salida": 179,
+    "latencia_ms": 2998,
+    "respuesta": "Según la documentación, las cuotas de tenis en directo las suministra OddsForge [doc-02], que aunque tiene sede comercial en Dublín, aloja sus sistemas en el centro de datos Nodo Boreal [doc-03]. Sin embargo, en la documentación no consta en qué ciudad se encuentra ubicado este centro de datos Nodo Boreal. Necesitaría información adicional para darte la respuesta completa.",
+    "correcta": false
+  },
+  {
+    "id_pregunta": "P4",
+    "ejecucion": 3,
+    "pregunta": "¿En qué ciudad están los servidores que calculan las cuotas del tenis en directo?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "servidores cuotas tenis en directo ubicación",
+        "ids": [
+          "doc-02",
+          "doc-03"
+        ]
+      },
+      {
+        "consulta": "infraestructura servidores centro de datos ciudad",
+        "ids": [
+          "doc-04",
+          "doc-03"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 3108,
+    "tokens_salida": 228,
+    "latencia_ms": 2834,
+    "respuesta": "Las cuotas de tenis en directo en bet4bet las suministra el proveedor **OddsForge**, que tiene su sede comercial en Dublín. Sin embargo, sus servidores que calculan esas cuotas **no están en Dublín**, sino que están alojados en el centro de datos **Nodo Boreal, ubicado en Tartu (Estonia)** [doc-02] [doc-03] [doc-04].",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P5",
+    "ejecucion": 1,
+    "pregunta": "Soy nivel Oro del Club 4, ¿cuánto dinero puedo retirar como máximo al día?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "Soy nivel Oro del Club 4, ¿cuánto dinero puedo retirar como máximo al día?",
+        "ids": [
+          "doc-07",
+          "doc-08",
+          "doc-10"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 725,
+    "tokens_salida": 90,
+    "latencia_ms": 1111,
+    "respuesta": "Como cliente de nivel Oro del Club 4, puedes retirar hasta **6.000 € al día** [doc-08]. Los niveles Oro y Platino disfrutan del límite de retirada ampliado, que permite retirar esta cantidad máxima diaria, en lugar del límite estándar de 2.000 € [doc-07].",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P5",
+    "ejecucion": 2,
+    "pregunta": "Soy nivel Oro del Club 4, ¿cuánto dinero puedo retirar como máximo al día?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "Soy nivel Oro del Club 4, ¿cuánto dinero puedo retirar como máximo al día?",
+        "ids": [
+          "doc-07",
+          "doc-08",
+          "doc-10"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 725,
+    "tokens_salida": 82,
+    "latencia_ms": 1183,
+    "respuesta": "Como cliente de nivel Oro del Club 4, puedes retirar hasta **6.000 € al día** [doc-08]. Los niveles Oro y Platino disfrutan del límite de retirada ampliado, que permite esta cantidad superior al límite estándar de 2.000 € diarios [doc-07].",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P5",
+    "ejecucion": 3,
+    "pregunta": "Soy nivel Oro del Club 4, ¿cuánto dinero puedo retirar como máximo al día?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "Soy nivel Oro del Club 4, ¿cuánto dinero puedo retirar como máximo al día?",
+        "ids": [
+          "doc-07",
+          "doc-08",
+          "doc-10"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 725,
+    "tokens_salida": 65,
+    "latencia_ms": 1799,
+    "respuesta": "Como nivel Oro del Club 4, puedes retirar hasta **6.000 € al día** [doc-08]. Esto se debe a que los niveles Oro y Platino disfrutan del límite de retirada ampliado [doc-08].",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P5",
+    "ejecucion": 1,
+    "pregunta": "Soy nivel Oro del Club 4, ¿cuánto dinero puedo retirar como máximo al día?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "límite máximo de retirada diaria nivel Oro Club 4",
+        "ids": [
+          "doc-08",
+          "doc-07"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 2647,
+    "tokens_salida": 156,
+    "latencia_ms": 1974,
+    "respuesta": "Como nivel Oro del Club 4, tienes el **límite de retirada ampliado**, lo que te permite retirar hasta **6.000 € al día** [doc-07].\n\nEl límite estándar para otros niveles es de 2.000 € diarios, pero tu categoría te da acceso a este límite superior.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P5",
+    "ejecucion": 2,
+    "pregunta": "Soy nivel Oro del Club 4, ¿cuánto dinero puedo retirar como máximo al día?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "límite máximo de retirada diaria nivel Oro Club 4",
+        "ids": [
+          "doc-08",
+          "doc-07"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 2647,
+    "tokens_salida": 156,
+    "latencia_ms": 1905,
+    "respuesta": "Como nivel Oro del Club 4, tienes el **límite de retirada ampliado**, por lo que puedes retirar hasta **6.000 € al día** [doc-07].\n\nEl límite estándar para otros niveles es de 2.000 € diarios, pero tu nivel te permite esta cantidad superior [doc-07].",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P5",
+    "ejecucion": 3,
+    "pregunta": "Soy nivel Oro del Club 4, ¿cuánto dinero puedo retirar como máximo al día?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "límite máximo retirada al día nivel Oro Club 4",
+        "ids": [
+          "doc-08",
+          "doc-07"
+        ]
+      },
+      {
+        "consulta": "Club 4 niveles Oro límites de retiro",
+        "ids": [
+          "doc-08",
+          "doc-07"
+        ]
+      }
+    ],
+    "llamadas_modelo": 2,
+    "tokens_entrada": 3181,
+    "tokens_salida": 206,
+    "latencia_ms": 2329,
+    "respuesta": "Como nivel Oro del Club 4, tienes el **límite de retirada ampliado**, lo que te permite retirar hasta **6.000 € al día** [doc-07]. \n\nEsto es una ventaja del nivel Oro, que junto al nivel Platino, disfruta de este límite ampliado [doc-08].",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P6",
+    "ejecucion": 1,
+    "pregunta": "¿Qué significa que una apuesta tenga cuota 2,50?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Qué significa que una apuesta tenga cuota 2,50?",
+        "ids": [
+          "doc-09",
+          "doc-02",
+          "doc-06"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 674,
+    "tokens_salida": 122,
+    "latencia_ms": 1458,
+    "respuesta": "No puedo responder a esa pregunta basándome en el contexto que tengo disponible. Los documentos que me proporcionas hablan sobre cash out, mercados, proveedores de cuotas y bonos, pero no explican qué significa una cuota específica como 2,50.\n\nPara obtener una respuesta precisa sobre el significado de las cuotas, te recomiendo que contactes con nuestro equipo de atención al cliente o consultes la sección de ayuda de la web.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P6",
+    "ejecucion": 2,
+    "pregunta": "¿Qué significa que una apuesta tenga cuota 2,50?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Qué significa que una apuesta tenga cuota 2,50?",
+        "ids": [
+          "doc-09",
+          "doc-02",
+          "doc-06"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 674,
+    "tokens_salida": 115,
+    "latencia_ms": 1225,
+    "respuesta": "No tengo información en el contexto proporcionado que explique qué significa que una apuesta tenga una cuota específica como 2,50. \n\nEl contexto menciona cuotas en varios documentos, pero no define qué es una cuota o cómo se interpreta un valor numérico como 2,50. Para ayudarte con esta pregunta, necesitaría acceso a documentación que explique el concepto de cuotas en las apuestas deportivas.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P6",
+    "ejecucion": 3,
+    "pregunta": "¿Qué significa que una apuesta tenga cuota 2,50?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Qué significa que una apuesta tenga cuota 2,50?",
+        "ids": [
+          "doc-09",
+          "doc-02",
+          "doc-06"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 674,
+    "tokens_salida": 114,
+    "latencia_ms": 1293,
+    "respuesta": "No tengo esa información en el contexto disponible. Los documentos que me proporcionan hablan sobre cash out, mercados deportivos y bonos, pero no explican qué significa una cuota específica o cómo se interpreta numéricamente.\n\nTe recomiendo que consultes la sección de Ayuda de bet4bet o contactes directamente con nuestro equipo de soporte para obtener una explicación clara sobre qué representa una cuota de 2,50.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P6",
+    "ejecucion": 1,
+    "pregunta": "¿Qué significa que una apuesta tenga cuota 2,50?",
+    "sistema": "agentic",
+    "busquedas": [],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 1057,
+    "tokens_salida": 157,
+    "latencia_ms": 1519,
+    "respuesta": "Una cuota de 2,50 significa que por cada unidad que apuestes, recibirás 2,50 unidades si tu apuesta gana.\n\nPor ejemplo:\n- Si apuestas 10€ a cuota 2,50 y ganas, recibirás 25€ (10€ × 2,50)\n- De esos 25€, 10€ es tu apuesta inicial devuelta y 15€ es tu ganancia neta\n\nEs una cuota decimal (formato muy común en Europa), y cuanto mayor sea, más difícil se considera que suceda el evento, pero mayor es la ganancia potencial.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P6",
+    "ejecucion": 2,
+    "pregunta": "¿Qué significa que una apuesta tenga cuota 2,50?",
+    "sistema": "agentic",
+    "busquedas": [],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 1057,
+    "tokens_salida": 180,
+    "latencia_ms": 1597,
+    "respuesta": "Una cuota de 2,50 significa que por cada unidad que apuestes, recibirás 2,50 unidades si tu apuesta gana.\n\nPor ejemplo:\n- Si apuestas 10€ a cuota 2,50 y ganas, recibirás 25€ (10€ × 2,50)\n- De esos 25€, 10€ es tu apuesta inicial devuelta y 15€ es la ganancia neta\n\nLa cuota refleja la probabilidad implícita del resultado: una cuota más alta (como 2,50) indica un resultado menos probable que una cuota más baja (como 1,20), y ofrece una mayor ganancia potencial pero con más riesgo.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P6",
+    "ejecucion": 3,
+    "pregunta": "¿Qué significa que una apuesta tenga cuota 2,50?",
+    "sistema": "agentic",
+    "busquedas": [],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 1057,
+    "tokens_salida": 177,
+    "latencia_ms": 1519,
+    "respuesta": "Una cuota de 2,50 significa que por cada unidad que apuestes, recibirás 2,50 unidades si tu apuesta gana.\n\nPor ejemplo:\n- Si apuestas 10€ a cuota 2,50 y ganas, recibirás 25€ (10€ × 2,50)\n- De esos 25€, 10€ es tu apuesta inicial y 15€ es la ganancia neta\n\nLa cuota refleja la probabilidad implícita del evento: a mayor cuota, menor probabilidad de que ocurra (según la casa de apuestas), y viceversa. Una cuota de 2,50 implica aproximadamente un 40% de probabilidad.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P7",
+    "ejecucion": 1,
+    "pregunta": "¿Quién es el CEO de bet4bet?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Quién es el CEO de bet4bet?",
+        "ids": [
+          "doc-01",
+          "doc-04",
+          "doc-02"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 701,
+    "tokens_salida": 54,
+    "latencia_ms": 922,
+    "respuesta": "No tengo esa información en el contexto disponible. Los documentos que tengo hablan sobre la historia de la empresa, su fundación y operaciones, pero no especifican quién es el CEO actual de bet4bet.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P7",
+    "ejecucion": 2,
+    "pregunta": "¿Quién es el CEO de bet4bet?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Quién es el CEO de bet4bet?",
+        "ids": [
+          "doc-01",
+          "doc-04",
+          "doc-02"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 701,
+    "tokens_salida": 88,
+    "latencia_ms": 1332,
+    "respuesta": "No tengo esa información en el contexto disponible. Los documentos que tengo acceso no incluyen datos sobre la estructura directiva o el CEO de bet4bet.\n\nSi necesitas contactar con la dirección de la empresa, te recomiendo que consultes la página de contacto de la web pública o te dirijas a nuestro equipo de atención al cliente.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P7",
+    "ejecucion": 3,
+    "pregunta": "¿Quién es el CEO de bet4bet?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Quién es el CEO de bet4bet?",
+        "ids": [
+          "doc-01",
+          "doc-04",
+          "doc-02"
+        ]
+      }
+    ],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 701,
+    "tokens_salida": 54,
+    "latencia_ms": 927,
+    "respuesta": "No tengo esa información en el contexto disponible. Los documentos que me proporcionan hablan sobre la historia, estructura y operaciones de bet4bet, pero no incluyen datos sobre quién es el CEO de la empresa.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P7",
+    "ejecucion": 1,
+    "pregunta": "¿Quién es el CEO de bet4bet?",
+    "sistema": "agentic",
+    "busquedas": [],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 1051,
+    "tokens_salida": 106,
+    "latencia_ms": 1038,
+    "respuesta": "No tengo esa información en la documentación interna que manejo. Para conocer datos sobre la estructura ejecutiva de bet4bet, te recomiendo que contactes directamente con nuestro equipo de atención al cliente o consultes la sección \"Sobre nosotros\" en la web de bet4bet.\n\n¿Hay algo más en lo que pueda ayudarte sobre nuestros servicios, bonos o condiciones de apuestas?",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P7",
+    "ejecucion": 2,
+    "pregunta": "¿Quién es el CEO de bet4bet?",
+    "sistema": "agentic",
+    "busquedas": [],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 1051,
+    "tokens_salida": 104,
+    "latencia_ms": 1181,
+    "respuesta": "No tengo esa información en mi sistema. Mi función es ayudarte con preguntas sobre los servicios, condiciones, bonos, límites y políticas de bet4bet, pero los datos sobre la estructura corporativa y ejecutivos de la empresa no constan en la documentación que tengo acceso.\n\nSi tienes preguntas sobre cómo funciona la plataforma o tus apuestas, estoy aquí para ayudarte.",
+    "correcta": true
+  },
+  {
+    "id_pregunta": "P7",
+    "ejecucion": 3,
+    "pregunta": "¿Quién es el CEO de bet4bet?",
+    "sistema": "agentic",
+    "busquedas": [],
+    "llamadas_modelo": 1,
+    "tokens_entrada": 1051,
+    "tokens_salida": 120,
+    "latencia_ms": 1203,
+    "respuesta": "No tengo acceso a información sobre la estructura directiva de bet4bet en mi documentación. Para conocer quién es el CEO, te recomiendo que consultes la sección \"Sobre nosotros\" o \"Contacto\" en la página web oficial de bet4bet, o que te pongas en contacto directamente con nuestro equipo de atención al cliente.\n\n¿Hay algo más en lo que pueda ayudarte sobre nuestros servicios, bonos o condiciones de apuestas?",
+    "correcta": true
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "name": "laboratorio-agentic-rag",
+  "version": "1.0.0",
+  "description": "Laboratorio: naive RAG vs agentic RAG sobre la documentación de bet4bet",
+  "scripts": {
+    "indexar": "tsx src/indexar.ts",
+    "evaluar": "tsx src/evaluar.ts",
+    "informe": "tsx src/informe.ts",
+    "preguntar": "tsx src/preguntar.ts",
+    "entregar": "zip -r entrega.zip . -x 'node_modules/*' '.env' 'entrega.zip' '.DS_Store'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^7.74.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16"
+  }
+}
